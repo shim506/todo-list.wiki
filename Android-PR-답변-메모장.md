@@ -1,1 +1,0 @@
-https://docs.google.com/document/d/1ilBLAndANLR7-qqQJw_JNJt9LLJIqt41xOH7bjpQ0wU/edit?usp=sharing
